@@ -1,8 +1,8 @@
 ### Szia, Sánta Roland vagyok!
 
-Mérnökinformatikus hallgató vagyok a Széchenyi István Egyetemen, fókuszban a Computer Engineering és a hardverfejlesztés. 
+Mérnökinformatikus hallgató vagyok a Széchenyi István Egyetemen. 
 
-Kifejezetten a **beágyazott rendszerek**, a **digitális tervezés** és az **alacsony szintű programozás** érdekel. Számomra az a legizgalmasabb, amikor a kód találkozik a fizikai valósággal. Célom, hogy mérnökként ne csak a szoftvert írjam, hanem magát a "vasat" is értsem és kezeljem, amin az fut.
+Kifejezetten a **beágyazott rendszerek**, a **digitális tervezés** és az **data engineering** érdekel. Számomra az a legizgalmasabb, amikor a kód találkozik a fizikai valósággal. Célom, hogy mérnökként ne csak a szoftvert írjam, hanem magát a "vasat" is értsem és kezeljem, amin az fut.
 
  **Amivel mostanában foglalkozom:**
 * Mikrokontroller programozás (regiszter szinten és HAL driverekkel)
